@@ -103,7 +103,8 @@ p {
 }
 
 /* Anchors must clear the fixed header */
-section[id] {
+section[id],
+[id]:target {
   scroll-margin-top: 96px;
 }
 

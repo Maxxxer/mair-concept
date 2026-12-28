@@ -62,8 +62,10 @@
   /* --- Lead forms (sketch only: nothing is sent to a server) ----------- */
   var EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-  panels.forEach(function (form) {
-    var status = form.querySelector('.lead-form__status');
+  var forms = document.querySelectorAll('.lead-form__panel, form.form-grid');
+
+  forms.forEach(function (form) {
+    var status = form.querySelector('.lead-form__status, .form-status');
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();
